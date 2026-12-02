@@ -120,8 +120,8 @@
                 "image": {
                   "src": "/static/projects/bloggo.jpg",
                   "alt": "Bloggo's gopher mascot writing",
-                  "width": 960,
-                  "height": 540
+                  "width": 480,
+                  "height": 270
                 }
               },
               {
@@ -131,10 +131,29 @@
                 "description": "A self-hosted passphrase manager written in Go.",
                 "image": {
                   "src": "/static/projects/passenger.jpg",
-                  "alt": "Passenger's key logo",
-                  "width": 960,
-                  "height": 540
+                  "alt": "Passenger's new account form",
+                  "width": 480,
+                  "height": 270
                 }
+              },
+              {
+                "title": "Tasarla",
+                "href": "https://github.com/Elagoht/tasarla",
+                "external": true,
+                "description": "An open-source kanban for teams: OIDC sign-in, rules per board and live updates, built on Collage.",
+                "image": {
+                  "src": "/static/projects/tasarla.jpg",
+                  "alt": "Tasarla's compass logo",
+                  "width": 480,
+                  "height": 270
+                }
+              },
+              {
+                "title": "Gesso",
+                "href": "https://github.com/Elagoht/gesso",
+                "external": true,
+                "icon": "server",
+                "description": "A modular Go backend framework for JSON APIs: modules from a model, typed handlers, generated OpenAPI 3.1."
               }
             ]
           },

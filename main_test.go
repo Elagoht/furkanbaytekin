@@ -109,6 +109,8 @@ func TestHomeRendersItsSectionsInOrder(t *testing.T) {
 		"Godot OGT",
 		"Oyun Sektörü Etkinlikleri",
 		"Best Game Graphics",
+		"Tasarla",
+		"Gesso",
 	} {
 		if !strings.Contains(body, want) {
 			t.Errorf("GET / does not contain %q", want)
