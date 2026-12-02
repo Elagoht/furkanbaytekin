@@ -111,18 +111,6 @@
                 }
               },
               {
-                "title": "pixabros.com",
-                "href": "https://pixabros.com",
-                "external": true,
-                "description": "The studio's site and its own admin CMS for games, devlogs and awards.",
-                "image": {
-                  "src": "/static/projects/pixabros-site.jpg",
-                  "alt": "PixaBros' home page: Brothers make games",
-                  "width": 480,
-                  "height": 270
-                }
-              },
-              {
                 "title": "Bloggo",
                 "href": "https://github.com/Elagoht/bloggo",
                 "external": true,
@@ -176,9 +164,9 @@
             "items": [
               {
                 "title": "DinoHard",
-                "href": "https://elagoht.itch.io/dinohard",
+                "href": "https://pixabros.com/games/dinohard",
                 "external": true,
-                "description": "1–4 player dinosaur action: steal eggs, raise a herd, topple rival titans. Runs on Steam Deck.",
+                "description": "1–4 player dinosaur action: steal the eggs, raise the herd, topple the rival titan. Runs on Steam Deck.",
                 "image": {
                   "src": "/static/projects/dinohard.jpg",
                   "alt": "DinoHard: a herd of dinosaurs on an island",
@@ -190,7 +178,7 @@
                 "title": "Dungrid Tactics",
                 "href": "https://pixabros.com/games/dungrid-tactics",
                 "external": true,
-                "description": "Turn-based 5v5 tactics fought across two grids.",
+                "description": "Turn-based 5v5 tactics on two 5×5 grids, in Endless, Tower, PvAI and PvP modes.",
                 "image": {
                   "src": "/static/projects/dungrid-tactics.jpg",
                   "alt": "Dungrid Tactics: two grids of heroes and monsters",
@@ -199,13 +187,97 @@
                 }
               },
               {
-                "title": "HAR",
-                "href": "https://pixabros.com/games/har",
+                "title": "SuperPixaBros",
+                "href": "https://pixabros.com/games/superpixabros",
                 "external": true,
-                "description": "A 2.5D local co-op on Ergenekon mountain, made for Turkic Game Jam 2026.",
+                "description": "Play as Furkan or Enes and escape the devil, fighting bats and frogs on the way.",
                 "image": {
-                  "src": "/static/projects/har.jpg",
-                  "alt": "HAR: a rider and a bear by a campfire",
+                  "src": "/static/projects/superpixabros.jpg",
+                  "alt": "SuperPixaBros cover",
+                  "width": 480,
+                  "height": 270
+                }
+              },
+              {
+                "title": "Masquarade Survivors",
+                "href": "https://pixabros.com/games/masquarade-survivors",
+                "external": true,
+                "description": "A bullet heaven where you swap between Bull, Scout and Mystic masks, each with its own weapons.",
+                "image": {
+                  "src": "/static/projects/masquarade-survivors.jpg",
+                  "alt": "Masquarade Survivors cover",
+                  "width": 480,
+                  "height": 270
+                }
+              },
+              {
+                "title": "Hack N' Dough",
+                "href": "https://pixabros.com/games/hack-n-dough",
+                "external": true,
+                "description": "A side-scrolling beat 'em up with claymation stop-motion visuals and combo attacks.",
+                "image": {
+                  "src": "/static/projects/hack-n-dough.jpg",
+                  "alt": "Hack N' Dough cover",
+                  "width": 480,
+                  "height": 270
+                }
+              },
+              {
+                "title": "TetraBros",
+                "href": "https://pixabros.com/games/tetrabros",
+                "external": true,
+                "description": "A chaotic two-player wizard duel among falling Tetris blocks, where only knockback kills.",
+                "image": {
+                  "src": "/static/projects/tetrabros.jpg",
+                  "alt": "TetraBros cover",
+                  "width": 480,
+                  "height": 270
+                }
+              },
+              {
+                "title": "The Forking Path",
+                "href": "https://pixabros.com/games/the-forking-path",
+                "external": true,
+                "description": "A grid-based puzzle adventure through generated caves, where every choice forks the path.",
+                "image": {
+                  "src": "/static/projects/the-forking-path.jpg",
+                  "alt": "The Forking Path cover",
+                  "width": 480,
+                  "height": 270
+                }
+              },
+              {
+                "title": "Sudo Mice",
+                "href": "https://pixabros.com/games/sudo-mice",
+                "external": true,
+                "description": "Two mice duel by typing terminal commands; sudo gives you root powers.",
+                "image": {
+                  "src": "/static/projects/sudo-mice.jpg",
+                  "alt": "Sudo Mice cover",
+                  "width": 480,
+                  "height": 270
+                }
+              },
+              {
+                "title": "Magical Veins",
+                "href": "https://pixabros.com/games/magical-veins",
+                "external": true,
+                "description": "Mine runes to power an ancient magical tower: heal, damage or energy, at four intensities.",
+                "image": {
+                  "src": "/static/projects/magical-veins.jpg",
+                  "alt": "Magical Veins cover",
+                  "width": 480,
+                  "height": 270
+                }
+              },
+              {
+                "title": "Rock'un Roll",
+                "href": "https://pixabros.com/games/rock-un-roll",
+                "external": true,
+                "description": "A rock-rolling simulator for Rakun Jam: guide a boulder through physics puzzles.",
+                "image": {
+                  "src": "/static/projects/rock-un-roll.jpg",
+                  "alt": "Rock'un Roll cover",
                   "width": 480,
                   "height": 270
                 }

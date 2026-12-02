@@ -124,6 +124,20 @@ func TestHomeRendersItsSectionsInOrder(t *testing.T) {
 	if strings.Contains(body, "StatiGo") {
 		t.Error("StatiGo is on the home page")
 	}
+	// pixabros.com is the studio's site, not a project of its own.
+	if strings.Contains(body, `<h3 class="project-title">pixabros.com</h3>`) {
+		t.Error("pixabros.com is shown as a project")
+	}
+	// The games are pixabros.com's first ten, in its order.
+	last = -1
+	for _, game := range []string{"DinoHard", "Dungrid Tactics", "SuperPixaBros", "Masquarade Survivors",
+		"Hack N&#39; Dough", "TetraBros", "The Forking Path", "Sudo Mice", "Magical Veins", "Rock&#39;un Roll"} {
+		at := strings.Index(body[last+1:], `<h3 class="project-title">`+game+`</h3>`)
+		if at < 0 {
+			t.Fatalf("GET / has no %s card after byte %d", game, last)
+		}
+		last += 1 + at
+	}
 }
 
 // Every project image is this site's own file, resized by opti-image: none is
