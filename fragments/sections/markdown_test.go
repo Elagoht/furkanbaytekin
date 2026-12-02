@@ -67,13 +67,13 @@ func TestProjectsWriteAsMarkdown(t *testing.T) {
 	w := &Markdown{base: "https://site.example"}
 	projectsView{Label: "Work", Groups: []projectGroup{{
 		Title: "Games",
-		Featured: project{
+		Featured: []project{{
 			Title: "PixaBros", Description: "A studio.", Href: "https://pixabros.com", Role: "Co-founder",
 			Image:  image{Src: "/static/projects/pixabros.png", Alt: "PixaBros"},
 			Badges: []string{"Best Game Graphics, TEDU Jam 2026"},
 			Tags:   []string{"Godot"},
-		},
-		Items: []project{{Title: "Godot OGT", Description: "A community.", Role: "Event Coordinator"}},
+		}, {Title: "Godot OGT", Description: "A community.", Role: "Event Coordinator"}},
+		Items: []project{{Title: "DinoHard", Description: "Dinosaurs."}},
 	}}}.markdown(w)
 	got := w.b.String()
 	for _, want := range []string{
@@ -85,6 +85,7 @@ func TestProjectsWriteAsMarkdown(t *testing.T) {
 		"Best Game Graphics, TEDU Jam 2026",
 		"Godot",
 		"**Godot OGT**",
+		"**DinoHard**",
 	} {
 		if !strings.Contains(got, want) {
 			t.Errorf("missing %q in\n%s", want, got)

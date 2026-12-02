@@ -6,7 +6,8 @@
       {{- range .Groups}}
       <div class="project-group">
         <h2 class="project-group-title">{{with .Icon}}<i class="ti ti-{{.}}" aria-hidden="true"></i>{{end}}{{.Title}}</h2>
-        {{- with .Featured}}
+        <div class="project-featured-grid">
+        {{- range .Featured}}
         {{if .Href}}<a class="project project-featured" href="{{.Href}}"{{if .External}} target="_blank" rel="noopener noreferrer"{{end}}>{{else}}<div class="project project-featured">{{end}}
           {{- if .Image.Src}}
           <img class="project-image" src="{{.Image.Src}}" alt="{{.Image.Alt}}" width="{{.Image.Width}}" height="{{.Image.Height}}" loading="lazy">
@@ -36,6 +37,8 @@
           </div>
         {{if .Href}}</a>{{else}}</div>{{end}}
         {{- end}}
+        </div>
+        {{- if .Items}}
         <div class="project-grid">
           {{- range .Items}}
           {{if .Href}}<a class="project" href="{{.Href}}"{{if .External}} target="_blank" rel="noopener noreferrer"{{end}}>{{else}}<div class="project">{{end}}
@@ -61,6 +64,7 @@
           {{if .Href}}</a>{{else}}</div>{{end}}
           {{- end}}
         </div>
+        {{- end}}
       </div>
       {{- end}}
     </div>

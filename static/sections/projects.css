@@ -2,11 +2,12 @@
   padding: 3.5rem 0;
 }
 
-/* Two groups, the same width: neither side of the work leads. */
+/* The groups one under the other, each the page's full width: neither side
+   of the work is squeezed into a column the other outgrows. */
 .project-groups {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
 }
 
 .project-group {
@@ -147,33 +148,21 @@ a.project:hover {
   font-weight: 600;
 }
 
-.project-grid {
+.project-featured-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 1rem;
 }
 
-@media (max-width: 52rem) {
-  .project-groups {
+/* As many equal columns as fit: two cards share a row, ten fill five. */
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr));
+  gap: 1rem;
+}
+
+@media (max-width: 43.75rem) {
+  .project-featured-grid {
     grid-template-columns: minmax(0, 1fr);
-    gap: 3rem;
   }
-}
-
-@media (max-width: 26rem) {
-  .project-grid {
-    grid-template-columns: minmax(0, 1fr);
-  }
-}
-
-/* A last card on its own takes the row, so a group never ends on a gap. */
-.project-grid > .project:last-child:nth-child(odd) {
-  grid-column: 1 / -1;
-  flex-direction: row;
-}
-
-.project-grid > .project:last-child:nth-child(odd) .project-image {
-  width: 50%;
-  border-right: 0.0625rem solid var(--border);
-  border-bottom: none;
 }

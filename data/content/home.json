@@ -79,24 +79,24 @@
           {
             "title": "Software",
             "icon": "code",
-            "featured": {
-              "title": "Collage",
-              "href": "https://collage.furkanbaytekin.dev",
-              "external": true,
-              "description": "A Go framework for the server-rendered web: pages built from cached fragments, updated one part at a time, shipped as one binary. 45+ plugins, and this site runs on it.",
-              "image": {
-                "src": "/static/projects/collage.jpg",
-                "alt": "Collage's home page: HTML from the server, fragment by fragment",
-                "width": 960,
-                "height": 540
+            "featured": [
+              {
+                "title": "Collage",
+                "href": "https://collage.furkanbaytekin.dev",
+                "external": true,
+                "description": "A Go framework for the server-rendered web: pages built from cached fragments, updated one part at a time, shipped as one binary. 45+ plugins, and this site runs on it.",
+                "image": {
+                  "src": "/static/projects/collage.jpg",
+                  "alt": "Collage's home page: HTML from the server, fragment by fragment",
+                  "width": 960,
+                  "height": 540
+                },
+                "tags": [
+                  "Go",
+                  "Server-rendered",
+                  "Open Source"
+                ]
               },
-              "tags": [
-                "Go",
-                "Server-rendered",
-                "Open Source"
-              ]
-            },
-            "items": [
               {
                 "title": "OSE · Oyun Sektörü Etkinlikleri",
                 "href": "https://oyunsektoruetkinlikleri.com",
@@ -106,10 +106,12 @@
                 "image": {
                   "src": "/static/projects/ose.jpg",
                   "alt": "OSE's home page with its event app",
-                  "width": 480,
-                  "height": 270
+                  "width": 960,
+                  "height": 540
                 }
-              },
+              }
+            ],
+            "items": [
               {
                 "title": "Bloggo",
                 "href": "https://github.com/Elagoht/bloggo",
@@ -118,8 +120,8 @@
                 "image": {
                   "src": "/static/projects/bloggo.jpg",
                   "alt": "Bloggo's gopher mascot writing",
-                  "width": 480,
-                  "height": 270
+                  "width": 960,
+                  "height": 540
                 }
               },
               {
@@ -130,8 +132,8 @@
                 "image": {
                   "src": "/static/projects/passenger.jpg",
                   "alt": "Passenger's key logo",
-                  "width": 480,
-                  "height": 270
+                  "width": 960,
+                  "height": 540
                 }
               }
             ]
@@ -139,28 +141,43 @@
           {
             "title": "Games",
             "icon": "device-gamepad-2",
-            "featured": {
-              "title": "PixaBros Studio",
-              "href": "https://pixabros.com",
-              "external": true,
-              "role": "Co-founder",
-              "description": "An indie studio of two brothers: code, art, music and design, all made by us. 19 games so far, most of them born in game jams.",
-              "image": {
-                "src": "/static/projects/pixabros.jpg",
-                "alt": "PixaBros: brothers make games",
-                "width": 960,
-                "height": 540
+            "featured": [
+              {
+                "title": "PixaBros Studio",
+                "href": "https://pixabros.com",
+                "external": true,
+                "role": "Co-founder",
+                "description": "An indie studio of two brothers: code, art, music and design, all made by us. 19 games so far, most of them born in game jams.",
+                "image": {
+                  "src": "/static/projects/pixabros.jpg",
+                  "alt": "PixaBros: brothers make games",
+                  "width": 960,
+                  "height": 540
+                },
+                "badges": [
+                  "Best Game Graphics · TEDU Jam 2026",
+                  "Best Game Mechanic · GGOG Ankara Game Jam 25"
+                ],
+                "tags": [
+                  "Godot",
+                  "Game Jams",
+                  "Indie"
+                ]
               },
-              "badges": [
-                "Best Game Graphics · TEDU Jam 2026",
-                "Best Game Mechanic · GGOG Ankara Game Jam 25"
-              ],
-              "tags": [
-                "Godot",
-                "Game Jams",
-                "Indie"
-              ]
-            },
+              {
+                "title": "Godot OGT",
+                "href": "https://godotogt.com",
+                "external": true,
+                "role": "Event Coordinator",
+                "description": "Turkey's Godot Engine community: game jams, meetups and workshops.",
+                "image": {
+                  "src": "/static/projects/godot-ogt.jpg",
+                  "alt": "Godot OGT's home page",
+                  "width": 960,
+                  "height": 540
+                }
+              }
+            ],
             "items": [
               {
                 "title": "DinoHard",
@@ -278,19 +295,6 @@
                 "image": {
                   "src": "/static/projects/rock-un-roll.jpg",
                   "alt": "Rock'un Roll cover",
-                  "width": 480,
-                  "height": 270
-                }
-              },
-              {
-                "title": "Godot OGT",
-                "href": "https://godotogt.com",
-                "external": true,
-                "role": "Event Coordinator",
-                "description": "Turkey's Godot Engine community: game jams, meetups and workshops.",
-                "image": {
-                  "src": "/static/projects/godot-ogt.jpg",
-                  "alt": "Godot OGT's home page",
                   "width": 480,
                   "height": 270
                 }

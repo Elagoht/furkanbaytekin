@@ -1,7 +1,7 @@
 package sections
 
-// projectsView is the work shown on a page, in groups side by side: each led by
-// one large card, with smaller cards under it.
+// projectsView is the work shown on a page, in groups one under the other: each
+// led by its large cards, two to a row, with smaller cards under them.
 type projectsView struct {
 	Label  string         `json:"label"`
 	Groups []projectGroup `json:"groups"`
@@ -10,7 +10,7 @@ type projectsView struct {
 type projectGroup struct {
 	Title    string    `json:"title"`
 	Icon     string    `json:"icon"`
-	Featured project   `json:"featured"`
+	Featured []project `json:"featured"`
 	Items    []project `json:"items"`
 }
 

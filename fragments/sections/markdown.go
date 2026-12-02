@@ -192,10 +192,11 @@ func (v projectsView) markdown(w *Markdown) {
 	w.heading(2, v.Label)
 	for _, g := range v.Groups {
 		w.heading(3, g.Title)
-		f := g.Featured
-		w.image(f.Image)
-		w.paragraph(f.line(w))
-		w.list(f.Badges)
+		for _, f := range g.Featured {
+			w.image(f.Image)
+			w.paragraph(f.line(w))
+			w.list(f.Badges)
+		}
 		items := make([]string, 0, len(g.Items))
 		for _, p := range g.Items {
 			items = append(items, p.line(w))
