@@ -288,13 +288,13 @@
                 }
               },
               {
-                "title": "Rock'un Roll",
-                "href": "https://pixabros.com/games/rock-un-roll",
+                "title": "Fok N' Roll",
+                "href": "https://pixabros.com/games/fok-n-roll",
                 "external": true,
-                "description": "A rock-rolling simulator for Rakun Jam: guide a boulder through physics puzzles.",
+                "description": "A rhythm game where seals rock out on stage. Give them the concert they deserve.",
                 "image": {
-                  "src": "/static/projects/rock-un-roll.jpg",
-                  "alt": "Rock'un Roll cover",
+                  "src": "/static/projects/fok-n-roll.jpg",
+                  "alt": "Fok N' Roll cover",
                   "width": 480,
                   "height": 270
                 }

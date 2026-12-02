@@ -128,10 +128,11 @@ func TestHomeRendersItsSectionsInOrder(t *testing.T) {
 	if strings.Contains(body, `<h3 class="project-title">pixabros.com</h3>`) {
 		t.Error("pixabros.com is shown as a project")
 	}
-	// The games are pixabros.com's first ten, in its order.
+	// The games are pixabros.com's first ten, in its order, with Fok N' Roll in
+	// Rock'un Roll's place.
 	last = -1
 	for _, game := range []string{"DinoHard", "Dungrid Tactics", "SuperPixaBros", "Masquarade Survivors",
-		"Hack N&#39; Dough", "TetraBros", "The Forking Path", "Sudo Mice", "Magical Veins", "Rock&#39;un Roll"} {
+		"Hack N&#39; Dough", "TetraBros", "The Forking Path", "Sudo Mice", "Magical Veins", "Fok N&#39; Roll"} {
 		at := strings.Index(body[last+1:], `<h3 class="project-title">`+game+`</h3>`)
 		if at < 0 {
 			t.Fatalf("GET / has no %s card after byte %d", game, last)
