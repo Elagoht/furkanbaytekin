@@ -92,7 +92,7 @@ func TestHomeRendersItsSectionsInOrder(t *testing.T) {
 	body := client(t).Get("/").WantStatus(http.StatusOK).Body
 
 	last := -1
-	for _, want := range []string{`class="hero"`, `class="section-sep"`, `class="hobbies"`, `class="stats"`} {
+	for _, want := range []string{`class="hero"`, `class="projects"`, `class="section-sep"`, `class="stats"`, `class="section-sep"`, `class="hobbies"`} {
 		at := strings.Index(body[last+1:], want)
 		if at < 0 {
 			t.Fatalf("GET / has no %s after byte %d", want, last)
@@ -100,10 +100,15 @@ func TestHomeRendersItsSectionsInOrder(t *testing.T) {
 		last += 1 + at
 	}
 	for _, want := range []string{
-		"<title>Furkan Baytekin | The Open Sourcerer - Fullstack Developer</title>",
+		"<title>Furkan Baytekin | Software Developer &amp; Game Developer</title>",
 		`<link rel="canonical" href="https://furkanbaytekin.dev/">`,
 		"Collecting Vinyl Records",
 		"YouTube Videos",
+		"Collage",
+		"PixaBros",
+		"Godot OGT",
+		"Oyun Sektörü Etkinlikleri",
+		"Best Game Graphics",
 	} {
 		if !strings.Contains(body, want) {
 			t.Errorf("GET / does not contain %q", want)
@@ -111,6 +116,31 @@ func TestHomeRendersItsSectionsInOrder(t *testing.T) {
 	}
 	if n := strings.Count(body, `name="description"`); n != 1 {
 		t.Errorf("GET / has %d descriptions, want exactly 1", n)
+	}
+	// Game jams are work now, not a hobby.
+	if strings.Contains(body, `<h3 class="hobby-title">Game Jams</h3>`) {
+		t.Error("Game Jams is still a hobby card")
+	}
+	if strings.Contains(body, "StatiGo") {
+		t.Error("StatiGo is on the home page")
+	}
+}
+
+// Every project image is this site's own file, resized by opti-image: none is
+// taken from another host.
+func TestProjectImagesAreServedByThisSite(t *testing.T) {
+	c := client(t)
+	body := c.Get("/").Body
+	srcs := regexp.MustCompile(`<img class="project-image" src="([^"]+)"`).FindAllStringSubmatch(body, -1)
+	if len(srcs) < 8 {
+		t.Fatalf("the home page has %d project images, want at least 8", len(srcs))
+	}
+	for _, src := range srcs {
+		if !strings.HasPrefix(src[1], "/_image/") {
+			t.Errorf("project image src = %q, want a /_image/ URL", src[1])
+			continue
+		}
+		c.Get(src[1]).WantStatus(http.StatusOK)
 	}
 }
 

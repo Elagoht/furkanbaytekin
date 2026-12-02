@@ -1,7 +1,7 @@
 {
   "seo": {
-    "title": "Furkan Baytekin | The Open Sourcerer - Fullstack Developer",
-    "description": "Software developer & open sourcerer. builds systems from architecture to production, modular monoliths, multitenant platforms on minimal infrastructure."
+    "title": "Furkan Baytekin | Software Developer & Game Developer",
+    "description": "Software developer and game developer. Builds Collage, a Go framework, and the OSE platform for Turkey's game industry; co-founded the indie studio PixaBros; coordinates events at Godot OGT."
   },
   "person": {},
   "sections": [
@@ -17,28 +17,33 @@
         "name": "Furkan Baytekin",
         "titles": [
           {
-            "label": "Fullstack Developer",
+            "label": "Software Developer",
             "icon": "code"
-          },
-          {
-            "label": "Open Sourcerer",
-            "icon": "brand-open-source"
           },
           {
             "label": "Game Developer",
             "icon": "device-gamepad-2"
           },
           {
-            "label": "Vibe Musician",
-            "icon": "music"
+            "label": "PixaBros Co-founder",
+            "icon": "users"
+          },
+          {
+            "label": "Open Sourcerer",
+            "icon": "brand-open-source"
           }
         ],
-        "bio": "I'm a Software Developer who has an educational background, so I can teach you how to code. I also describe myself as an open sourcerer. I play the bass guitar and keen on reading books. I obsessed with vinyl records and retro stuff (to get away from the software for a bit).",
+        "bio": "I build software and games with the same care. On the software side I make Collage, a Go framework for server-rendered sites, and I'm the system architect behind OSE, the platform that gathers Turkey's game-industry events. On the game side I co-founded PixaBros with my brother, ship games made in Godot, and coordinate events at the Godot OGT community. I'm a teacher by training, so I write, record and teach a lot, and away from the screen it's bass guitar and vinyl records.",
         "actions": [
           {
             "label": "Read the Blog",
             "href": "/blogs",
             "variant": "primary"
+          },
+          {
+            "label": "PixaBros",
+            "href": "https://pixabros.com",
+            "variant": "ghost"
           },
           {
             "label": "Get in Touch",
@@ -67,32 +72,158 @@
       }
     },
     {
-      "type": "separator"
-    },
-    {
-      "type": "hobbies",
+      "type": "projects",
       "data": {
-        "label": "Hobbies",
-        "items": [
+        "label": "Work",
+        "groups": [
           {
+            "title": "Software",
+            "icon": "code",
+            "featured": {
+              "title": "Collage",
+              "href": "https://collage.furkanbaytekin.dev",
+              "external": true,
+              "description": "A Go framework for the server-rendered web: pages built from cached fragments, updated one part at a time, shipped as one binary. 45+ plugins, and this site runs on it.",
+              "image": {
+                "src": "/static/projects/collage.jpg",
+                "alt": "Collage's home page: HTML from the server, fragment by fragment",
+                "width": 960,
+                "height": 540
+              },
+              "tags": [
+                "Go",
+                "Server-rendered",
+                "Open Source"
+              ]
+            },
+            "items": [
+              {
+                "title": "OSE · Oyun Sektörü Etkinlikleri",
+                "href": "https://oyunsektoruetkinlikleri.com",
+                "external": true,
+                "role": "System Architect & Product Owner",
+                "description": "Turkey's game-industry events in one place: 3,700+ events shared since 2022, on the web and in the app.",
+                "image": {
+                  "src": "/static/projects/ose.jpg",
+                  "alt": "OSE's home page with its event app",
+                  "width": 480,
+                  "height": 270
+                }
+              },
+              {
+                "title": "pixabros.com",
+                "href": "https://pixabros.com",
+                "external": true,
+                "description": "The studio's site and its own admin CMS for games, devlogs and awards.",
+                "image": {
+                  "src": "/static/projects/pixabros-site.jpg",
+                  "alt": "PixaBros' home page: Brothers make games",
+                  "width": 480,
+                  "height": 270
+                }
+              },
+              {
+                "title": "Bloggo",
+                "href": "https://github.com/Elagoht/bloggo",
+                "external": true,
+                "description": "A single-binary blog CMS in Go and React, with version management.",
+                "image": {
+                  "src": "/static/projects/bloggo.jpg",
+                  "alt": "Bloggo's gopher mascot writing",
+                  "width": 480,
+                  "height": 270
+                }
+              },
+              {
+                "title": "Passenger",
+                "href": "https://github.com/Elagoht/passenger-go",
+                "external": true,
+                "description": "A self-hosted passphrase manager written in Go.",
+                "image": {
+                  "src": "/static/projects/passenger.jpg",
+                  "alt": "Passenger's key logo",
+                  "width": 480,
+                  "height": 270
+                }
+              }
+            ]
+          },
+          {
+            "title": "Games",
             "icon": "device-gamepad-2",
-            "title": "Game Jams",
-            "description": "Game jams are my way of unwinding. I compose and record soundtracks with bass and electric guitars and a MIDI keyboard — and occasionally go full solo as both dev and musician."
-          },
-          {
-            "icon": "guitar-pick",
-            "title": "Playing Electro & Bass Guitar",
-            "description": "I've been playing the bass guitar since 2017. I like to compose and play music on my own."
-          },
-          {
-            "icon": "book",
-            "title": "Reading Books",
-            "description": "I read books to get away from the software for a bit, but I always end up reading about software."
-          },
-          {
-            "icon": "player-record",
-            "title": "Collecting Vinyl Records",
-            "description": "I'm obsessed with vinyl records. I have a collection of vinyl records and the oldest one is from 1969 original pressing."
+            "featured": {
+              "title": "PixaBros Studio",
+              "href": "https://pixabros.com",
+              "external": true,
+              "role": "Co-founder",
+              "description": "An indie studio of two brothers: code, art, music and design, all made by us. 19 games so far, most of them born in game jams.",
+              "image": {
+                "src": "/static/projects/pixabros.jpg",
+                "alt": "PixaBros: brothers make games",
+                "width": 960,
+                "height": 540
+              },
+              "badges": [
+                "Best Game Graphics · TEDU Jam 2026",
+                "Best Game Mechanic · GGOG Ankara Game Jam 25"
+              ],
+              "tags": [
+                "Godot",
+                "Game Jams",
+                "Indie"
+              ]
+            },
+            "items": [
+              {
+                "title": "DinoHard",
+                "href": "https://elagoht.itch.io/dinohard",
+                "external": true,
+                "description": "1–4 player dinosaur action: steal eggs, raise a herd, topple rival titans. Runs on Steam Deck.",
+                "image": {
+                  "src": "/static/projects/dinohard.jpg",
+                  "alt": "DinoHard: a herd of dinosaurs on an island",
+                  "width": 480,
+                  "height": 270
+                }
+              },
+              {
+                "title": "Dungrid Tactics",
+                "href": "https://pixabros.com/games/dungrid-tactics",
+                "external": true,
+                "description": "Turn-based 5v5 tactics fought across two grids.",
+                "image": {
+                  "src": "/static/projects/dungrid-tactics.jpg",
+                  "alt": "Dungrid Tactics: two grids of heroes and monsters",
+                  "width": 480,
+                  "height": 270
+                }
+              },
+              {
+                "title": "HAR",
+                "href": "https://pixabros.com/games/har",
+                "external": true,
+                "description": "A 2.5D local co-op on Ergenekon mountain, made for Turkic Game Jam 2026.",
+                "image": {
+                  "src": "/static/projects/har.jpg",
+                  "alt": "HAR: a rider and a bear by a campfire",
+                  "width": 480,
+                  "height": 270
+                }
+              },
+              {
+                "title": "Godot OGT",
+                "href": "https://godotogt.com",
+                "external": true,
+                "role": "Event Coordinator",
+                "description": "Turkey's Godot Engine community: game jams, meetups and workshops.",
+                "image": {
+                  "src": "/static/projects/godot-ogt.jpg",
+                  "alt": "Godot OGT's home page",
+                  "width": 480,
+                  "height": 270
+                }
+              }
+            ]
           }
         ]
       }
@@ -116,15 +247,47 @@
             "external": true
           },
           {
-            "value": "16",
-            "label": "Languages",
-            "href": "/about"
+            "value": "19",
+            "label": "Games",
+            "href": "https://pixabros.com",
+            "external": true
           },
           {
-            "value": "1",
-            "label": "Udemy Course",
-            "href": "https://www.udemy.com/user/furkan-baytekin/",
+            "value": "3,700+",
+            "label": "OSE Events",
+            "href": "https://oyunsektoruetkinlikleri.com",
             "external": true
+          }
+        ]
+      }
+    },
+    {
+      "type": "separator"
+    },
+    {
+      "type": "hobbies",
+      "data": {
+        "label": "Hobbies",
+        "items": [
+          {
+            "icon": "music",
+            "title": "Composing Soundtracks",
+            "description": "I compose and record soundtracks with bass and electric guitars and a MIDI keyboard, often for our own jam games."
+          },
+          {
+            "icon": "guitar-pick",
+            "title": "Playing Electro & Bass Guitar",
+            "description": "I've been playing the bass guitar since 2017. I like to compose and play music on my own."
+          },
+          {
+            "icon": "book",
+            "title": "Reading Books",
+            "description": "I read books to get away from the software for a bit, but I always end up reading about software."
+          },
+          {
+            "icon": "player-record",
+            "title": "Collecting Vinyl Records",
+            "description": "I'm obsessed with vinyl records. I have a collection of vinyl records and the oldest one is from 1969 original pressing."
           }
         ]
       }
