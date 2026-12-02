@@ -188,6 +188,35 @@ func (v educationView) markdown(w *Markdown) {
 	w.list(items)
 }
 
+func (v projectsView) markdown(w *Markdown) {
+	w.heading(2, v.Label)
+	for _, g := range v.Groups {
+		w.heading(3, g.Title)
+		f := g.Featured
+		w.image(f.Image)
+		w.paragraph(f.line(w))
+		w.list(f.Badges)
+		items := make([]string, 0, len(g.Items))
+		for _, p := range g.Items {
+			items = append(items, p.line(w))
+		}
+		w.list(items)
+	}
+}
+
+// line is a project in one line: its linked title, role, description and tags.
+func (p project) line(w *Markdown) string {
+	title := bold(w.link(p.Title, p.Href))
+	if p.Role != "" {
+		title += " (" + oneLine(p.Role) + ")"
+	}
+	tags := ""
+	if len(p.Tags) > 0 {
+		tags = "*" + strings.Join(p.Tags, ", ") + "*"
+	}
+	return joinNonEmpty(" ", joinNonEmpty(": ", title, p.Description), tags)
+}
+
 // bold is text in **bold**, or nothing for no text.
 func bold(text string) string {
 	if text = oneLine(text); text == "" {

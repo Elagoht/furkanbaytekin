@@ -60,3 +60,37 @@ func TestListsInARowStayApart(t *testing.T) {
 		t.Errorf("got\n%s\nwant\n%s", got, want)
 	}
 }
+
+// A project card writes as a linked bold title under its group, with its role,
+// badges and tags; a project with no image writes no empty image.
+func TestProjectsWriteAsMarkdown(t *testing.T) {
+	w := &Markdown{base: "https://site.example"}
+	projectsView{Label: "Work", Groups: []projectGroup{{
+		Title: "Games",
+		Featured: project{
+			Title: "PixaBros", Description: "A studio.", Href: "https://pixabros.com", Role: "Co-founder",
+			Image:  image{Src: "/static/projects/pixabros.png", Alt: "PixaBros"},
+			Badges: []string{"Best Game Graphics, TEDU Jam 2026"},
+			Tags:   []string{"Godot"},
+		},
+		Items: []project{{Title: "Godot OGT", Description: "A community.", Role: "Event Coordinator"}},
+	}}}.markdown(w)
+	got := w.b.String()
+	for _, want := range []string{
+		"## Work\n",
+		"### Games\n",
+		"![PixaBros](https://site.example/static/projects/pixabros.png)",
+		"**[PixaBros](https://pixabros.com)**",
+		"Co-founder",
+		"Best Game Graphics, TEDU Jam 2026",
+		"Godot",
+		"**Godot OGT**",
+	} {
+		if !strings.Contains(got, want) {
+			t.Errorf("missing %q in\n%s", want, got)
+		}
+	}
+	if strings.Count(got, "![") != 1 {
+		t.Errorf("want exactly one image:\n%s", got)
+	}
+}

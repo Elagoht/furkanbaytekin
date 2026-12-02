@@ -1,0 +1,68 @@
+{{stylesheet "/static/sections/projects.css"}}
+<div class="container">
+  <section class="projects">
+    <p class="section-label">{{.Label}}</p>
+    <div class="project-groups">
+      {{- range .Groups}}
+      <div class="project-group">
+        <h2 class="project-group-title">{{with .Icon}}<i class="ti ti-{{.}}" aria-hidden="true"></i>{{end}}{{.Title}}</h2>
+        {{- with .Featured}}
+        {{if .Href}}<a class="project project-featured" href="{{.Href}}"{{if .External}} target="_blank" rel="noopener noreferrer"{{end}}>{{else}}<div class="project project-featured">{{end}}
+          {{- if .Image.Src}}
+          <img class="project-image" src="{{.Image.Src}}" alt="{{.Image.Alt}}" width="{{.Image.Width}}" height="{{.Image.Height}}" loading="lazy">
+          {{- else}}
+          <div class="project-image project-placeholder" aria-hidden="true"><i class="ti ti-{{.Icon}}"></i></div>
+          {{- end}}
+          <div class="project-body">
+            {{- if .Badges}}
+            <ul class="project-badges">
+              {{- range .Badges}}
+              <li class="project-badge"><i class="ti ti-trophy" aria-hidden="true"></i>{{.}}</li>
+              {{- end}}
+            </ul>
+            {{- end}}
+            <h3 class="project-title">{{.Title}}</h3>
+            {{- with .Role}}
+            <p class="project-role">{{.}}</p>
+            {{- end}}
+            <p class="project-desc">{{.Description}}</p>
+            {{- if .Tags}}
+            <ul class="project-tags">
+              {{- range .Tags}}
+              <li>{{.}}</li>
+              {{- end}}
+            </ul>
+            {{- end}}
+          </div>
+        {{if .Href}}</a>{{else}}</div>{{end}}
+        {{- end}}
+        <div class="project-grid">
+          {{- range .Items}}
+          {{if .Href}}<a class="project" href="{{.Href}}"{{if .External}} target="_blank" rel="noopener noreferrer"{{end}}>{{else}}<div class="project">{{end}}
+            {{- if .Image.Src}}
+            <img class="project-image" src="{{.Image.Src}}" alt="{{.Image.Alt}}" width="{{.Image.Width}}" height="{{.Image.Height}}" loading="lazy">
+            {{- else}}
+            <div class="project-image project-placeholder" aria-hidden="true"><i class="ti ti-{{.Icon}}"></i></div>
+            {{- end}}
+            <div class="project-body">
+              {{- if .Badges}}
+              <ul class="project-badges">
+                {{- range .Badges}}
+                <li class="project-badge"><i class="ti ti-trophy" aria-hidden="true"></i>{{.}}</li>
+                {{- end}}
+              </ul>
+              {{- end}}
+              <h3 class="project-title">{{.Title}}</h3>
+              {{- with .Role}}
+              <p class="project-role">{{.}}</p>
+              {{- end}}
+              <p class="project-desc">{{.Description}}</p>
+            </div>
+          {{if .Href}}</a>{{else}}</div>{{end}}
+          {{- end}}
+        </div>
+      </div>
+      {{- end}}
+    </div>
+  </section>
+</div>
