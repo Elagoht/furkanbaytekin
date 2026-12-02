@@ -131,7 +131,7 @@
                 "description": "A self-hosted passphrase manager written in Go.",
                 "image": {
                   "src": "/static/projects/passenger.jpg",
-                  "alt": "Passenger's new account form",
+                  "alt": "Passenger's key logo",
                   "width": 480,
                   "height": 270
                 }
