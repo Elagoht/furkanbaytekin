@@ -4,11 +4,11 @@
     <p class="section-label">{{.Label}}</p>
     <div class="hobby-grid">
       {{- range .Items}}
-      <div class="hobby-card">
+      {{if .Href}}<a class="hobby-card" href="{{.Href}}">{{else}}<div class="hobby-card">{{end}}
         <i class="ti ti-{{.Icon}} hobby-icon" aria-hidden="true"></i>
-        <h3 class="hobby-title">{{.Title}}</h3>
+        <h3 class="hobby-title">{{.Title}}{{if .Href}} <i class="ti ti-arrow-right" aria-hidden="true"></i>{{end}}</h3>
         <p class="hobby-desc">{{.Description}}</p>
-      </div>
+      {{if .Href}}</a>{{else}}</div>{{end}}
       {{- end}}
     </div>
   </section>

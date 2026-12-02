@@ -382,7 +382,8 @@
           {
             "icon": "player-record",
             "title": "Collecting Vinyl Records",
-            "description": "I'm obsessed with vinyl records. I have a collection of vinyl records and the oldest one is from 1969 original pressing."
+            "description": "I'm obsessed with vinyl records. I have a collection of vinyl records and the oldest one is from 1969 original pressing.",
+            "href": "/records"
           }
         ]
       }

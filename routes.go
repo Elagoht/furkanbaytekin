@@ -36,6 +36,10 @@ func register(app *collage.App, src routeSources) error {
 	if err != nil {
 		return fmt.Errorf("page %q: %w", "about", err)
 	}
+	records, err := landingpages.Records(src.store)
+	if err != nil {
+		return fmt.Errorf("page %q: %w", "records", err)
+	}
 	posts := &blogfragments.Blog{Store: src.store, Client: src.client, Renderer: blog.NewRenderer(src.client)}
 	llms, err := llmsDocument(src.store, src.client)
 	if err != nil {
@@ -46,6 +50,7 @@ func register(app *collage.App, src routeSources) error {
 		home,
 		about,
 		landingpages.AboutMarkdown(src.store),
+		records,
 		blogpages.List(posts),
 		blogpages.Search(posts),
 		blogpages.Post(posts),

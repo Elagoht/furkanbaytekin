@@ -22,6 +22,11 @@
       "href": "/about"
     },
     {
+      "label": "Records",
+      "icon": "vinyl",
+      "href": "/records"
+    },
+    {
       "label": "Blogs",
       "icon": "article",
       "href": "/blogs"

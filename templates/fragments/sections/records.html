@@ -1,0 +1,34 @@
+{{stylesheet "/static/sections/records.css"}}
+<div class="container">
+  <section class="records">
+    <h1 class="records-title">{{.Label}}</h1>
+    {{- with .Intro}}
+    <p class="records-intro">{{.}}</p>
+    {{- end}}
+    <ul class="record-shelf">
+      {{- range .Items}}
+      <li class="record">
+        <div class="record-art">
+          <div class="record-disc" aria-hidden="true">
+            <img class="record-label" src="{{.Cover.Src}}" width="{{.Cover.Width}}" height="{{.Cover.Height}}" loading="lazy" alt="">
+          </div>
+          {{- /* alt after the size: opti-image misreads the size after a dotted İ (COLLAGE-NOTES.md) */}}
+          <img class="record-cover" src="{{.Cover.Src}}" width="{{.Cover.Width}}" height="{{.Cover.Height}}" loading="lazy" alt="{{.Cover.Alt}}">
+        </div>
+        <p class="record-album">{{.Album}}</p>
+        <p class="record-artist">{{.Artist}}</p>
+        {{- if or .Spotify .YouTube}}
+        <p class="record-links">
+          {{- with .Spotify}}
+          <a href="{{.}}" target="_blank" rel="noopener noreferrer" aria-label="Listen on Spotify"><i class="ti ti-brand-spotify" aria-hidden="true"></i>Spotify</a>
+          {{- end}}
+          {{- with .YouTube}}
+          <a href="{{.}}" target="_blank" rel="noopener noreferrer" aria-label="Listen on YouTube"><i class="ti ti-brand-youtube" aria-hidden="true"></i>YouTube</a>
+          {{- end}}
+        </p>
+        {{- end}}
+      </li>
+      {{- end}}
+    </ul>
+  </section>
+</div>

@@ -1,0 +1,654 @@
+{
+  "seo": {
+    "title": "Records - Furkan Baytekin",
+    "description": "My vinyl shelf: prog rock, metal, Turkish rock and classical, with where to listen to each record."
+  },
+  "person": {},
+  "sections": [
+    {
+      "type": "records",
+      "data": {
+        "label": "Records",
+        "intro": "The 53 records on my shelf: a lot of progressive rock, some metal, Turkish rock and a little classical. The oldest is an original pressing from 1969. Hover a sleeve to pull the record out, or follow it to Spotify or YouTube.",
+        "items": [
+          {
+            "artist": "Adamlar",
+            "album": "Eski Dostum Tankla Gelmiş",
+            "cover": {
+              "src": "/static/records/adamlar-eski-dostum-tankla-gelmis.jpg",
+              "alt": "Eski Dostum Tankla Gelmiş by Adamlar, the sleeve",
+              "width": 400,
+              "height": 400
+            },
+            "spotify": "https://open.spotify.com/search/Adamlar%20Eski%20Dostum%20Tankla%20Gelmi%C5%9F",
+            "youtube": "https://www.youtube.com/results?search_query=Adamlar+Eski+Dostum+Tankla+Gelmi%C5%9F"
+          },
+          {
+            "artist": "Alcest",
+            "album": "Les Voyages de l'âme",
+            "cover": {
+              "src": "/static/records/alcest-les-voyages-de-l-ame.jpg",
+              "alt": "Les Voyages de l'âme by Alcest, the sleeve",
+              "width": 400,
+              "height": 400
+            },
+            "spotify": "https://open.spotify.com/search/Alcest%20Les%20Voyages%20de%20l%27%C3%A2me",
+            "youtube": "https://www.youtube.com/results?search_query=Alcest+Les+Voyages+de+l%27%C3%A2me"
+          },
+          {
+            "artist": "America",
+            "album": "A Horse with No Name",
+            "cover": {
+              "src": "/static/records/america-a-horse-with-no-name.jpg",
+              "alt": "A Horse with No Name by America, the sleeve",
+              "width": 400,
+              "height": 400
+            },
+            "spotify": "https://open.spotify.com/search/America%20A%20Horse%20with%20No%20Name",
+            "youtube": "https://www.youtube.com/results?search_query=America+A+Horse+with+No+Name"
+          },
+          {
+            "artist": "Anthony Phillips",
+            "album": "The Geese & the Ghost",
+            "cover": {
+              "src": "/static/records/anthony-phillips-the-geese-the-ghost.jpg",
+              "alt": "The Geese & the Ghost by Anthony Phillips, the sleeve",
+              "width": 400,
+              "height": 400
+            },
+            "spotify": "https://open.spotify.com/search/Anthony%20Phillips%20The%20Geese%20%26%20the%20Ghost",
+            "youtube": "https://www.youtube.com/results?search_query=Anthony+Phillips+The+Geese+%26+the+Ghost"
+          },
+          {
+            "artist": "Astor Piazzolla",
+            "album": "Libertango",
+            "cover": {
+              "src": "/static/records/astor-piazzolla-libertango.jpg",
+              "alt": "Libertango by Astor Piazzolla, the sleeve",
+              "width": 400,
+              "height": 400
+            },
+            "spotify": "https://open.spotify.com/search/Astor%20Piazzolla%20Libertango",
+            "youtube": "https://www.youtube.com/results?search_query=Astor+Piazzolla+Libertango"
+          },
+          {
+            "artist": "Beethoven",
+            "album": "Klaviersonaten Nr. 21 & 23",
+            "cover": {
+              "src": "/static/records/beethoven-klaviersonaten-nr-21-23.jpg",
+              "alt": "Klaviersonaten Nr. 21 & 23 by Beethoven, the sleeve",
+              "width": 400,
+              "height": 400
+            },
+            "spotify": "https://open.spotify.com/search/Beethoven%20Klaviersonaten%20Nr.%2021%20%26%2023",
+            "youtube": "https://www.youtube.com/results?search_query=Beethoven+Klaviersonaten+Nr.+21+%26+23"
+          },
+          {
+            "artist": "Beethoven",
+            "album": "Klaviertrios Op. 70 Nr. 1 & 2",
+            "cover": {
+              "src": "/static/records/beethoven-klaviertrios-op-70-nr-1-2.jpg",
+              "alt": "Klaviertrios Op. 70 Nr. 1 & 2 by Beethoven, the sleeve",
+              "width": 400,
+              "height": 400
+            },
+            "spotify": "https://open.spotify.com/search/Beethoven%20Klaviertrios%20Op.%2070%20Nr.%201%20%26%202",
+            "youtube": "https://www.youtube.com/results?search_query=Beethoven+Klaviertrios+Op.+70+Nr.+1+%26+2"
+          },
+          {
+            "artist": "Beethoven",
+            "album": "Missa Solemnis",
+            "cover": {
+              "src": "/static/records/beethoven-missa-solemnis.jpg",
+              "alt": "Missa Solemnis by Beethoven, the sleeve",
+              "width": 400,
+              "height": 400
+            },
+            "spotify": "https://open.spotify.com/search/Beethoven%20Missa%20Solemnis",
+            "youtube": "https://www.youtube.com/results?search_query=Beethoven+Missa+Solemnis"
+          },
+          {
+            "artist": "Camel",
+            "album": "Mirage",
+            "cover": {
+              "src": "/static/records/camel-mirage.jpg",
+              "alt": "Mirage by Camel, the sleeve",
+              "width": 400,
+              "height": 400
+            },
+            "spotify": "https://open.spotify.com/search/Camel%20Mirage",
+            "youtube": "https://www.youtube.com/results?search_query=Camel+Mirage"
+          },
+          {
+            "artist": "Camel",
+            "album": "Rain Dances",
+            "cover": {
+              "src": "/static/records/camel-rain-dances.jpg",
+              "alt": "Rain Dances by Camel, the sleeve",
+              "width": 400,
+              "height": 400
+            },
+            "spotify": "https://open.spotify.com/search/Camel%20Rain%20Dances",
+            "youtube": "https://www.youtube.com/results?search_query=Camel+Rain+Dances"
+          },
+          {
+            "artist": "Cynic",
+            "album": "Kindly Bent to Free Us",
+            "cover": {
+              "src": "/static/records/cynic-kindly-bent-to-free-us.jpg",
+              "alt": "Kindly Bent to Free Us by Cynic, the sleeve",
+              "width": 400,
+              "height": 400
+            },
+            "spotify": "https://open.spotify.com/search/Cynic%20Kindly%20Bent%20to%20Free%20Us",
+            "youtube": "https://www.youtube.com/results?search_query=Cynic+Kindly+Bent+to+Free+Us"
+          },
+          {
+            "artist": "Death",
+            "album": "Symbolic",
+            "cover": {
+              "src": "/static/records/death-symbolic.jpg",
+              "alt": "Symbolic by Death, the sleeve",
+              "width": 400,
+              "height": 400
+            },
+            "spotify": "https://open.spotify.com/search/Death%20Symbolic",
+            "youtube": "https://www.youtube.com/results?search_query=Death+Symbolic"
+          },
+          {
+            "artist": "Dismember",
+            "album": "Massive Killing Capacity",
+            "cover": {
+              "src": "/static/records/dismember-massive-killing-capacity.jpg",
+              "alt": "Massive Killing Capacity by Dismember, the sleeve",
+              "width": 400,
+              "height": 400
+            },
+            "spotify": "https://open.spotify.com/search/Dismember%20Massive%20Killing%20Capacity",
+            "youtube": "https://www.youtube.com/results?search_query=Dismember+Massive+Killing+Capacity"
+          },
+          {
+            "artist": "Dream Theater",
+            "album": "Distant Memories: Live in London",
+            "cover": {
+              "src": "/static/records/dream-theater-distant-memories-live-in-london.jpg",
+              "alt": "Distant Memories: Live in London by Dream Theater, the sleeve",
+              "width": 400,
+              "height": 400
+            },
+            "spotify": "https://open.spotify.com/search/Dream%20Theater%20Distant%20Memories%3A%20Live%20in%20London",
+            "youtube": "https://www.youtube.com/results?search_query=Dream+Theater+Distant+Memories%3A+Live+in+London"
+          },
+          {
+            "artist": "Dream Theater",
+            "album": "Images and Words",
+            "cover": {
+              "src": "/static/records/dream-theater-images-and-words.jpg",
+              "alt": "Images and Words by Dream Theater, the sleeve",
+              "width": 400,
+              "height": 400
+            },
+            "spotify": "https://open.spotify.com/search/Dream%20Theater%20Images%20and%20Words",
+            "youtube": "https://www.youtube.com/results?search_query=Dream+Theater+Images+and+Words"
+          },
+          {
+            "artist": "Eagles",
+            "album": "Their Greatest Hits",
+            "cover": {
+              "src": "/static/records/eagles-their-greatest-hits.jpg",
+              "alt": "Their Greatest Hits by Eagles, the sleeve",
+              "width": 400,
+              "height": 400
+            },
+            "spotify": "https://open.spotify.com/search/Eagles%20Their%20Greatest%20Hits",
+            "youtube": "https://www.youtube.com/results?search_query=Eagles+Their+Greatest+Hits"
+          },
+          {
+            "artist": "Electric Light Orchestra",
+            "album": "Time",
+            "cover": {
+              "src": "/static/records/electric-light-orchestra-time.jpg",
+              "alt": "Time by Electric Light Orchestra, the sleeve",
+              "width": 400,
+              "height": 400
+            },
+            "spotify": "https://open.spotify.com/search/Electric%20Light%20Orchestra%20Time",
+            "youtube": "https://www.youtube.com/results?search_query=Electric+Light+Orchestra+Time"
+          },
+          {
+            "artist": "Eloy",
+            "album": "Silent Cries and Mighty Echoes",
+            "cover": {
+              "src": "/static/records/eloy-silent-cries-and-mighty-echoes.jpg",
+              "alt": "Silent Cries and Mighty Echoes by Eloy, the sleeve",
+              "width": 400,
+              "height": 400
+            },
+            "spotify": "https://open.spotify.com/search/Eloy%20Silent%20Cries%20and%20Mighty%20Echoes",
+            "youtube": "https://www.youtube.com/results?search_query=Eloy+Silent+Cries+and+Mighty+Echoes"
+          },
+          {
+            "artist": "Ezginin Günlüğü",
+            "album": "Dargın mıyız",
+            "cover": {
+              "src": "/static/records/ezginin-gunlugu-dargin-miyiz.jpg",
+              "alt": "Dargın mıyız by Ezginin Günlüğü, the sleeve",
+              "width": 400,
+              "height": 400
+            },
+            "spotify": "https://open.spotify.com/search/Ezginin%20G%C3%BCnl%C3%BC%C4%9F%C3%BC%20Darg%C4%B1n%20m%C4%B1y%C4%B1z",
+            "youtube": "https://www.youtube.com/results?search_query=Ezginin+G%C3%BCnl%C3%BC%C4%9F%C3%BC+Darg%C4%B1n+m%C4%B1y%C4%B1z"
+          },
+          {
+            "artist": "Focus",
+            "album": "Focus 3",
+            "cover": {
+              "src": "/static/records/focus-focus-3.jpg",
+              "alt": "Focus 3 by Focus, the sleeve",
+              "width": 400,
+              "height": 400
+            },
+            "spotify": "https://open.spotify.com/search/Focus%20Focus%203",
+            "youtube": "https://www.youtube.com/results?search_query=Focus+Focus+3"
+          },
+          {
+            "artist": "Focus",
+            "album": "Moving Waves",
+            "cover": {
+              "src": "/static/records/focus-moving-waves.jpg",
+              "alt": "Moving Waves by Focus, the sleeve",
+              "width": 400,
+              "height": 400
+            },
+            "spotify": "https://open.spotify.com/search/Focus%20Moving%20Waves",
+            "youtube": "https://www.youtube.com/results?search_query=Focus+Moving+Waves"
+          },
+          {
+            "artist": "Frank Sinatra",
+            "album": "The Great American Songbook",
+            "cover": {
+              "src": "/static/records/frank-sinatra-the-great-american-songbook.jpg",
+              "alt": "The Great American Songbook by Frank Sinatra, the sleeve",
+              "width": 400,
+              "height": 400
+            },
+            "spotify": "https://open.spotify.com/search/Frank%20Sinatra%20The%20Great%20American%20Songbook",
+            "youtube": "https://www.youtube.com/results?search_query=Frank+Sinatra+The+Great+American+Songbook"
+          },
+          {
+            "artist": "Genesis",
+            "album": "Selling England by the Pound",
+            "cover": {
+              "src": "/static/records/genesis-selling-england-by-the-pound.jpg",
+              "alt": "Selling England by the Pound by Genesis, the sleeve",
+              "width": 400,
+              "height": 400
+            },
+            "spotify": "https://open.spotify.com/search/Genesis%20Selling%20England%20by%20the%20Pound",
+            "youtube": "https://www.youtube.com/results?search_query=Genesis+Selling+England+by+the+Pound"
+          },
+          {
+            "artist": "Gevende",
+            "album": "Sen Balık Değilsin Ki",
+            "cover": {
+              "src": "/static/records/gevende-sen-balik-degilsin-ki.jpg",
+              "alt": "Sen Balık Değilsin Ki by Gevende, the sleeve",
+              "width": 400,
+              "height": 400
+            },
+            "spotify": "https://open.spotify.com/search/Gevende%20Sen%20Bal%C4%B1k%20De%C4%9Filsin%20Ki",
+            "youtube": "https://www.youtube.com/results?search_query=Gevende+Sen+Bal%C4%B1k+De%C4%9Filsin+Ki"
+          },
+          {
+            "artist": "Jethro Tull",
+            "album": "Thick as a Brick",
+            "cover": {
+              "src": "/static/records/jethro-tull-thick-as-a-brick.jpg",
+              "alt": "Thick as a Brick by Jethro Tull, the sleeve",
+              "width": 400,
+              "height": 400
+            },
+            "spotify": "https://open.spotify.com/search/Jethro%20Tull%20Thick%20as%20a%20Brick",
+            "youtube": "https://www.youtube.com/results?search_query=Jethro+Tull+Thick+as+a+Brick"
+          },
+          {
+            "artist": "Kalben",
+            "album": "Kalben",
+            "cover": {
+              "src": "/static/records/kalben-kalben.jpg",
+              "alt": "Kalben by Kalben, the sleeve",
+              "width": 400,
+              "height": 400
+            },
+            "spotify": "https://open.spotify.com/search/Kalben%20Kalben",
+            "youtube": "https://www.youtube.com/results?search_query=Kalben+Kalben"
+          },
+          {
+            "artist": "King Crimson",
+            "album": "In the Court of the Crimson King",
+            "cover": {
+              "src": "/static/records/king-crimson-in-the-court-of-the-crimson-king.jpg",
+              "alt": "In the Court of the Crimson King by King Crimson, the sleeve",
+              "width": 400,
+              "height": 400
+            },
+            "spotify": "https://open.spotify.com/search/King%20Crimson%20In%20the%20Court%20of%20the%20Crimson%20King",
+            "youtube": "https://www.youtube.com/results?search_query=King+Crimson+In+the+Court+of+the+Crimson+King"
+          },
+          {
+            "artist": "Led Zeppelin",
+            "album": "Led Zeppelin IV",
+            "cover": {
+              "src": "/static/records/led-zeppelin-led-zeppelin-iv.jpg",
+              "alt": "Led Zeppelin IV by Led Zeppelin, the sleeve",
+              "width": 400,
+              "height": 400
+            },
+            "spotify": "https://open.spotify.com/search/Led%20Zeppelin%20Led%20Zeppelin%20IV",
+            "youtube": "https://www.youtube.com/results?search_query=Led+Zeppelin+Led+Zeppelin+IV"
+          },
+          {
+            "artist": "Liszt",
+            "album": "Liszt and Prague",
+            "cover": {
+              "src": "/static/records/liszt-liszt-and-prague.jpg",
+              "alt": "Liszt and Prague by Liszt, the sleeve",
+              "width": 400,
+              "height": 400
+            },
+            "spotify": "https://open.spotify.com/search/Liszt%20Liszt%20and%20Prague",
+            "youtube": "https://www.youtube.com/results?search_query=Liszt+Liszt+and+Prague"
+          },
+          {
+            "artist": "Metallica",
+            "album": "S&M",
+            "cover": {
+              "src": "/static/records/metallica-s-m.jpg",
+              "alt": "S&M by Metallica, the sleeve",
+              "width": 400,
+              "height": 400
+            },
+            "spotify": "https://open.spotify.com/search/Metallica%20S%26M",
+            "youtube": "https://www.youtube.com/results?search_query=Metallica+S%26M"
+          },
+          {
+            "artist": "Mike Oldfield",
+            "album": "To France",
+            "cover": {
+              "src": "/static/records/mike-oldfield-to-france.jpg",
+              "alt": "To France by Mike Oldfield, the sleeve",
+              "width": 400,
+              "height": 400
+            },
+            "spotify": "https://open.spotify.com/search/Mike%20Oldfield%20To%20France",
+            "youtube": "https://www.youtube.com/results?search_query=Mike+Oldfield+To+France"
+          },
+          {
+            "artist": "Mike Oldfield",
+            "album": "Tubular Bells",
+            "cover": {
+              "src": "/static/records/mike-oldfield-tubular-bells.jpg",
+              "alt": "Tubular Bells by Mike Oldfield, the sleeve",
+              "width": 400,
+              "height": 400
+            },
+            "spotify": "https://open.spotify.com/search/Mike%20Oldfield%20Tubular%20Bells",
+            "youtube": "https://www.youtube.com/results?search_query=Mike+Oldfield+Tubular+Bells"
+          },
+          {
+            "artist": "Mozart",
+            "album": "Klarinettenkonzert / Konzert für Flöte und Harfe",
+            "cover": {
+              "src": "/static/records/mozart-klarinettenkonzert-konzert-fur-flote-und-harfe.jpg",
+              "alt": "Klarinettenkonzert / Konzert für Flöte und Harfe by Mozart, the sleeve",
+              "width": 400,
+              "height": 400
+            },
+            "spotify": "https://open.spotify.com/search/Mozart%20Klarinettenkonzert%20/%20Konzert%20f%C3%BCr%20Fl%C3%B6te%20und%20Harfe",
+            "youtube": "https://www.youtube.com/results?search_query=Mozart+Klarinettenkonzert+%2F+Konzert+f%C3%BCr+Fl%C3%B6te+und+Harfe"
+          },
+          {
+            "artist": "Pink Floyd",
+            "album": "Animals",
+            "cover": {
+              "src": "/static/records/pink-floyd-animals.jpg",
+              "alt": "Animals by Pink Floyd, the sleeve",
+              "width": 400,
+              "height": 400
+            },
+            "spotify": "https://open.spotify.com/search/Pink%20Floyd%20Animals",
+            "youtube": "https://www.youtube.com/results?search_query=Pink+Floyd+Animals"
+          },
+          {
+            "artist": "Pink Floyd",
+            "album": "Atom Heart Mother",
+            "cover": {
+              "src": "/static/records/pink-floyd-atom-heart-mother.jpg",
+              "alt": "Atom Heart Mother by Pink Floyd, the sleeve",
+              "width": 400,
+              "height": 400
+            },
+            "spotify": "https://open.spotify.com/search/Pink%20Floyd%20Atom%20Heart%20Mother",
+            "youtube": "https://www.youtube.com/results?search_query=Pink+Floyd+Atom+Heart+Mother"
+          },
+          {
+            "artist": "Pink Floyd",
+            "album": "Meddle",
+            "cover": {
+              "src": "/static/records/pink-floyd-meddle.jpg",
+              "alt": "Meddle by Pink Floyd, the sleeve",
+              "width": 400,
+              "height": 400
+            },
+            "spotify": "https://open.spotify.com/search/Pink%20Floyd%20Meddle",
+            "youtube": "https://www.youtube.com/results?search_query=Pink+Floyd+Meddle"
+          },
+          {
+            "artist": "Pink Floyd",
+            "album": "The Dark Side of the Moon",
+            "cover": {
+              "src": "/static/records/pink-floyd-the-dark-side-of-the-moon.jpg",
+              "alt": "The Dark Side of the Moon by Pink Floyd, the sleeve",
+              "width": 400,
+              "height": 400
+            },
+            "spotify": "https://open.spotify.com/search/Pink%20Floyd%20The%20Dark%20Side%20of%20the%20Moon",
+            "youtube": "https://www.youtube.com/results?search_query=Pink+Floyd+The+Dark+Side+of+the+Moon"
+          },
+          {
+            "artist": "Pink Floyd",
+            "album": "The Division Bell",
+            "cover": {
+              "src": "/static/records/pink-floyd-the-division-bell.jpg",
+              "alt": "The Division Bell by Pink Floyd, the sleeve",
+              "width": 400,
+              "height": 400
+            },
+            "spotify": "https://open.spotify.com/search/Pink%20Floyd%20The%20Division%20Bell",
+            "youtube": "https://www.youtube.com/results?search_query=Pink+Floyd+The+Division+Bell"
+          },
+          {
+            "artist": "Pink Floyd",
+            "album": "The Wall",
+            "cover": {
+              "src": "/static/records/pink-floyd-the-wall.jpg",
+              "alt": "The Wall by Pink Floyd, the sleeve",
+              "width": 400,
+              "height": 400
+            },
+            "spotify": "https://open.spotify.com/search/Pink%20Floyd%20The%20Wall",
+            "youtube": "https://www.youtube.com/results?search_query=Pink+Floyd+The+Wall"
+          },
+          {
+            "artist": "Pink Floyd",
+            "album": "Wish You Were Here",
+            "cover": {
+              "src": "/static/records/pink-floyd-wish-you-were-here.jpg",
+              "alt": "Wish You Were Here by Pink Floyd, the sleeve",
+              "width": 400,
+              "height": 400
+            },
+            "spotify": "https://open.spotify.com/search/Pink%20Floyd%20Wish%20You%20Were%20Here",
+            "youtube": "https://www.youtube.com/results?search_query=Pink+Floyd+Wish+You+Were+Here"
+          },
+          {
+            "artist": "Radiohead",
+            "album": "OK Computer OKNOTOK",
+            "cover": {
+              "src": "/static/records/radiohead-ok-computer-oknotok.jpg",
+              "alt": "OK Computer OKNOTOK by Radiohead, the sleeve",
+              "width": 400,
+              "height": 400
+            },
+            "spotify": "https://open.spotify.com/search/Radiohead%20OK%20Computer%20OKNOTOK",
+            "youtube": "https://www.youtube.com/results?search_query=Radiohead+OK+Computer+OKNOTOK"
+          },
+          {
+            "artist": "Redd",
+            "album": "Mükemmel Boşluk",
+            "cover": {
+              "src": "/static/records/redd-mukemmel-bosluk.jpg",
+              "alt": "Mükemmel Boşluk by Redd, the sleeve",
+              "width": 400,
+              "height": 400
+            },
+            "spotify": "https://open.spotify.com/search/Redd%20M%C3%BCkemmel%20Bo%C5%9Fluk",
+            "youtube": "https://www.youtube.com/results?search_query=Redd+M%C3%BCkemmel+Bo%C5%9Fluk"
+          },
+          {
+            "artist": "Renaissance",
+            "album": "Renaissance",
+            "cover": {
+              "src": "/static/records/renaissance-renaissance.jpg",
+              "alt": "Renaissance by Renaissance, the sleeve",
+              "width": 400,
+              "height": 400
+            },
+            "spotify": "https://open.spotify.com/search/Renaissance%20Renaissance",
+            "youtube": "https://www.youtube.com/results?search_query=Renaissance+Renaissance"
+          },
+          {
+            "artist": "Rotting Christ",
+            "album": "Sleep of the Angels",
+            "cover": {
+              "src": "/static/records/rotting-christ-sleep-of-the-angels.jpg",
+              "alt": "Sleep of the Angels by Rotting Christ, the sleeve",
+              "width": 400,
+              "height": 400
+            },
+            "spotify": "https://open.spotify.com/search/Rotting%20Christ%20Sleep%20of%20the%20Angels",
+            "youtube": "https://www.youtube.com/results?search_query=Rotting+Christ+Sleep+of+the+Angels"
+          },
+          {
+            "artist": "Simon & Garfunkel",
+            "album": "Bridge over Troubled Water",
+            "cover": {
+              "src": "/static/records/simon-garfunkel-bridge-over-troubled-water.jpg",
+              "alt": "Bridge over Troubled Water by Simon & Garfunkel, the sleeve",
+              "width": 400,
+              "height": 400
+            },
+            "spotify": "https://open.spotify.com/search/Simon%20%26%20Garfunkel%20Bridge%20over%20Troubled%20Water",
+            "youtube": "https://www.youtube.com/results?search_query=Simon+%26+Garfunkel+Bridge+over+Troubled+Water"
+          },
+          {
+            "artist": "Straws",
+            "album": "Deadlines",
+            "cover": {
+              "src": "/static/records/straws-deadlines.jpg",
+              "alt": "Deadlines by Straws, the sleeve",
+              "width": 400,
+              "height": 400
+            },
+            "spotify": "https://open.spotify.com/search/Straws%20Deadlines",
+            "youtube": "https://www.youtube.com/results?search_query=Straws+Deadlines"
+          },
+          {
+            "artist": "Supertramp",
+            "album": "Crime of the Century",
+            "cover": {
+              "src": "/static/records/supertramp-crime-of-the-century.jpg",
+              "alt": "Crime of the Century by Supertramp, the sleeve",
+              "width": 400,
+              "height": 400
+            },
+            "spotify": "https://open.spotify.com/search/Supertramp%20Crime%20of%20the%20Century",
+            "youtube": "https://www.youtube.com/results?search_query=Supertramp+Crime+of+the+Century"
+          },
+          {
+            "artist": "Tchaikovsky",
+            "album": "Pathétique",
+            "cover": {
+              "src": "/static/records/tchaikovsky-pathetique.jpg",
+              "alt": "Pathétique by Tchaikovsky, the sleeve",
+              "width": 400,
+              "height": 400
+            },
+            "spotify": "https://open.spotify.com/search/Tchaikovsky%20Path%C3%A9tique",
+            "youtube": "https://www.youtube.com/results?search_query=Tchaikovsky+Path%C3%A9tique"
+          },
+          {
+            "artist": "Triumvirat",
+            "album": "Spartacus",
+            "cover": {
+              "src": "/static/records/triumvirat-spartacus.jpg",
+              "alt": "Spartacus by Triumvirat, the sleeve",
+              "width": 400,
+              "height": 400
+            },
+            "spotify": "https://open.spotify.com/search/Triumvirat%20Spartacus",
+            "youtube": "https://www.youtube.com/results?search_query=Triumvirat+Spartacus"
+          },
+          {
+            "artist": "Wishbone Ash",
+            "album": "Just Testing",
+            "cover": {
+              "src": "/static/records/wishbone-ash-just-testing.jpg",
+              "alt": "Just Testing by Wishbone Ash, the sleeve",
+              "width": 400,
+              "height": 400
+            },
+            "spotify": "https://open.spotify.com/search/Wishbone%20Ash%20Just%20Testing",
+            "youtube": "https://www.youtube.com/results?search_query=Wishbone+Ash+Just+Testing"
+          },
+          {
+            "artist": "Yüzyüzeyken Konuşuruz",
+            "album": "Akustik Travma",
+            "cover": {
+              "src": "/static/records/yuzyuzeyken-konusuruz-akustik-travma.jpg",
+              "alt": "Akustik Travma by Yüzyüzeyken Konuşuruz, the sleeve",
+              "width": 400,
+              "height": 400
+            },
+            "spotify": "https://open.spotify.com/search/Y%C3%BCzy%C3%BCzeyken%20Konu%C5%9Furuz%20Akustik%20Travma",
+            "youtube": "https://www.youtube.com/results?search_query=Y%C3%BCzy%C3%BCzeyken+Konu%C5%9Furuz+Akustik+Travma"
+          },
+          {
+            "artist": "Yüzyüzeyken Konuşuruz",
+            "album": "Kader Sokak",
+            "cover": {
+              "src": "/static/records/yuzyuzeyken-konusuruz-kader-sokak.jpg",
+              "alt": "Kader Sokak by Yüzyüzeyken Konuşuruz, the sleeve",
+              "width": 400,
+              "height": 400
+            },
+            "spotify": "https://open.spotify.com/search/Y%C3%BCzy%C3%BCzeyken%20Konu%C5%9Furuz%20Kader%20Sokak",
+            "youtube": "https://www.youtube.com/results?search_query=Y%C3%BCzy%C3%BCzeyken+Konu%C5%9Furuz+Kader+Sokak"
+          },
+          {
+            "artist": "Various Artists",
+            "album": "En İyileriyle 45'lik Plaklar",
+            "cover": {
+              "src": "/static/records/various-artists-en-iyileriyle-45-lik-plaklar.jpg",
+              "alt": "En İyileriyle 45'lik Plaklar by Various Artists, the sleeve",
+              "width": 400,
+              "height": 400
+            },
+            "spotify": "https://open.spotify.com/search/En%20%C4%B0yileriyle%2045%27lik%20Plaklar",
+            "youtube": "https://www.youtube.com/results?search_query=En+%C4%B0yileriyle+45%27lik+Plaklar"
+          }
+        ]
+      }
+    }
+  ]
+}

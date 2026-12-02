@@ -129,7 +129,7 @@ func (v hobbiesView) markdown(w *Markdown) {
 	w.heading(2, v.Label)
 	items := make([]string, 0, len(v.Items))
 	for _, h := range v.Items {
-		items = append(items, joinNonEmpty(": ", bold(h.Title), h.Description))
+		items = append(items, joinNonEmpty(": ", bold(w.link(h.Title, h.Href)), h.Description))
 	}
 	w.list(items)
 }
@@ -203,6 +203,23 @@ func (v projectsView) markdown(w *Markdown) {
 		}
 		w.list(items)
 	}
+}
+
+func (v recordsView) markdown(w *Markdown) {
+	w.heading(1, v.Label)
+	w.paragraph(v.Intro)
+	items := make([]string, 0, len(v.Items))
+	for _, r := range v.Items {
+		links := make([]string, 0, 2)
+		if r.Spotify != "" {
+			links = append(links, w.link("Spotify", r.Spotify))
+		}
+		if r.YouTube != "" {
+			links = append(links, w.link("YouTube", r.YouTube))
+		}
+		items = append(items, joinNonEmpty(" · ", joinNonEmpty(" — ", bold(r.Artist), r.Album), strings.Join(links, ", ")))
+	}
+	w.list(items)
 }
 
 // line is a project in one line: its linked title, role, description and tags.

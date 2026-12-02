@@ -95,3 +95,23 @@ func TestProjectsWriteAsMarkdown(t *testing.T) {
 		t.Errorf("want exactly one image:\n%s", got)
 	}
 }
+
+// A record writes as its artist in bold, its album, and its listening links.
+func TestRecordsWriteAsMarkdown(t *testing.T) {
+	w := &Markdown{base: "https://site.example"}
+	recordsView{Label: "Records", Intro: "My shelf.", Items: []record{
+		{Artist: "Camel", Album: "Mirage", Spotify: "https://open.spotify.com/album/x", YouTube: "https://music.youtube.com/y"},
+		{Artist: "Kalben", Album: "Kalben"},
+	}}.markdown(w)
+	got := w.b.String()
+	for _, want := range []string{
+		"# Records\n",
+		"My shelf.",
+		"**Camel** — Mirage · [Spotify](https://open.spotify.com/album/x), [YouTube](https://music.youtube.com/y)",
+		"- **Kalben** — Kalben\n",
+	} {
+		if !strings.Contains(got, want) {
+			t.Errorf("missing %q in\n%s", want, got)
+		}
+	}
+}

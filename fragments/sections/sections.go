@@ -37,6 +37,7 @@ var kinds = map[string]kind{
 	"experience": typed[experienceView]("experience"),
 	"education":  typed[educationView]("education"),
 	"projects":   typed[projectsView]("projects"),
+	"records":    typed[recordsView]("records"),
 	// A line between sections on the page; between Markdown sections the
 	// headings are enough.
 	"separator": {fragment: separator, markdown: func(json.RawMessage, *Markdown) error { return nil }},
@@ -47,7 +48,7 @@ var kinds = map[string]kind{
 type view interface {
 	heroView | hobbiesView | statsView |
 		profileView | chipsView | stackView | expertiseView | experienceView | educationView |
-		projectsView
+		projectsView | recordsView
 	markdown(w *Markdown)
 }
 

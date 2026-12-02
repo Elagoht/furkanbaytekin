@@ -341,3 +341,31 @@ func TestPreviousAddressesRedirect(t *testing.T) {
 		c.Get(to).WantStatus(http.StatusOK)
 	}
 }
+
+// /records is the vinyl shelf: every sleeve is this site's own file, and the
+// header and the vinyl hobby lead to it.
+func TestRecordsShelf(t *testing.T) {
+	c := client(t)
+	body := c.Get("/records").WantStatus(http.StatusOK).Body
+	covers := regexp.MustCompile(`<img class="record-cover" src="([^"]+)"`).FindAllStringSubmatch(body, -1)
+	if len(covers) != 53 {
+		t.Errorf("the shelf has %d records, want 53", len(covers))
+	}
+	for _, src := range covers {
+		if !strings.HasPrefix(src[1], "/_image/") {
+			t.Errorf("record cover src = %q, want a /_image/ URL", src[1])
+		}
+	}
+	if len(covers) > 0 {
+		c.Get(covers[0][1]).WantStatus(http.StatusOK)
+	}
+	for _, want := range []string{"Wish You Were Here", "Pink Floyd", "open.spotify.com", "youtube.com"} {
+		if !strings.Contains(body, want) {
+			t.Errorf("GET /records does not contain %q", want)
+		}
+	}
+	home := c.Get("/").Body
+	if !strings.Contains(home, `href="/records"`) {
+		t.Error("the home page does not link /records")
+	}
+}

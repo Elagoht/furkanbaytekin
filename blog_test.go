@@ -325,7 +325,7 @@ func TestSitemapListsPagesAndEveryPost(t *testing.T) {
 	for _, u := range set.URLs {
 		got[u.Loc] = u.LastMod
 	}
-	for _, want := range []string{"https://furkanbaytekin.dev/", "https://furkanbaytekin.dev/about", "https://furkanbaytekin.dev/blogs", "https://furkanbaytekin.dev/blogs/second"} {
+	for _, want := range []string{"https://furkanbaytekin.dev/", "https://furkanbaytekin.dev/about", "https://furkanbaytekin.dev/records", "https://furkanbaytekin.dev/blogs", "https://furkanbaytekin.dev/blogs/second"} {
 		if _, ok := got[want]; !ok {
 			t.Errorf("the sitemap does not list %s", want)
 		}
@@ -333,8 +333,8 @@ func TestSitemapListsPagesAndEveryPost(t *testing.T) {
 	if !strings.HasPrefix(got["https://furkanbaytekin.dev/blogs/hello-world"], "2026-08-30") {
 		t.Errorf("hello-world lastmod = %q, want its update date", got["https://furkanbaytekin.dev/blogs/hello-world"])
 	}
-	if len(set.URLs) != 5 {
-		t.Errorf("the sitemap has %d URLs, want 5: a post repeated across CMS pages is listed once", len(set.URLs))
+	if len(set.URLs) != 6 {
+		t.Errorf("the sitemap has %d URLs, want 6: a post repeated across CMS pages is listed once", len(set.URLs))
 	}
 }
 
