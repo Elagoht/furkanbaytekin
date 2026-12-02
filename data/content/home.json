@@ -41,6 +41,11 @@
             "variant": "primary"
           },
           {
+            "label": "Browse the Records",
+            "href": "/records",
+            "variant": "ghost"
+          },
+          {
             "label": "PixaBros",
             "href": "https://pixabros.com",
             "variant": "ghost"
