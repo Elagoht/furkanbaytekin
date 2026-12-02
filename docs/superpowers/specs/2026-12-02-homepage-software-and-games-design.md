@@ -80,9 +80,10 @@ weight); on phones they stack. `badges` render as award ribbons
 - Stats: 160+ Blog Posts · 90+ YouTube Videos · 19 Games · 3,700+ OSE Events
   (Languages and Udemy stay on /about).
 
-**Images:** cover per card from pixabros.com (games, studio logo), `ose/`
-folder on the desktop (OSE), screenshots of collage.furkanbaytekin.dev and
-pixabros.com, Bloggo/Passenger screenshots or repo social images. Resized
+**Images:** only from public sources — covers from pixabros.com (games,
+studio logo), screenshots of oyunsektoruetkinlikleri.com,
+collage.furkanbaytekin.dev and pixabros.com, Bloggo/Passenger screenshots or
+repo social images. Nothing from local folders outside this repo. Resized
 to ≤ 800px wide, WebP, under `static/projects/`, with explicit
 width/height to avoid layout shift.
 
